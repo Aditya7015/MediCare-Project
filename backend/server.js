@@ -16,10 +16,9 @@ import { getUsers, getUserById, addUserProfile, logVitalReading } from './servic
 import { checkDrugInteractions } from './services/interactionService.js';
 import { registerAccount, loginAccount, getAuthenticatedSession, logoutSession } from './services/authService.js';
 
-dotenv.config();
-
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+dotenv.config({ path: path.join(__dirname, '../.env') });
 const distPath = path.join(__dirname, '../frontend/dist');
 
 const app = express();
