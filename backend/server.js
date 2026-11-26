@@ -539,28 +539,31 @@ app.post('/api/medicines/interaction-check', (req, res) => {
   }
 });
 
-// Serve frontend static build if present (monolith mode), otherwise serve clean API root status (Render mode)
-if (fs.existsSync(distPath)) {
-  app.use(express.static(distPath));
-  app.get('*', (req, res, next) => {
-    if (req.path.startsWith('/api')) {
-      return next();
-    }
-    res.sendFile(path.join(distPath, 'index.html'), (err) => {
-      if (err) next();
+// Serve static files and bind listener only outside Vercel serverless runtime
+if (!process.env.VERCEL) {
+  if (fs.existsSync(distPath)) {
+    app.use(express.static(distPath));
+    app.get('*', (req, res, next) => {
+      if (req.path.startsWith('/api')) {
+        return next();
+      }
+      res.sendFile(path.join(distPath, 'index.html'), (err) => {
+        if (err) next();
+      });
     });
-  });
-} else {
-  app.get('/', (req, res) => {
-    res.json({
-      status: 'online',
-      service: 'MediCare AI Backend API',
-      healthCheck: '/api/health',
-      documentation: 'Connect Vercel frontend via VITE_API_URL'
+  } else {
+    app.get('/', (req, res) => {
+      res.json({
+        status: 'online',
+        service: 'MediCare AI Backend API',
+        healthCheck: '/api/health'
+      });
     });
+  }
+
+  app.listen(PORT, '0.0.0.0', () => {
+    console.log(`[MediCare Backend] Running on port ${PORT}`);
   });
 }
 
-app.listen(PORT, '0.0.0.0', () => {
-  console.log(`[MediCare Backend] Running on port ${PORT}`);
-});
+export default app;
