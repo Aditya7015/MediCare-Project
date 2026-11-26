@@ -1,0 +1,25 @@
+METROPOLITAN PATHOLOGY & CLINICAL LABORATORIES
+NABH & NABL ACCREDITED DIAGNOSTIC CENTER
+PATIENT LAB REPORT: DIABETIC & METABOLIC COMPREHENSIVE PANEL
+
+Patient Name: Rajesh Verma               Age / Sex: 46 Y / Male
+Referred By: Dr. Self                   Date: 24-Nov-2026
+Sample ID: MP-98234-L                   Report Status: Final Verified
+
+-----------------------------------------------------------------------------------
+TEST NAME                            RESULT       UNIT        REFERENCE INTERVAL
+-----------------------------------------------------------------------------------
+Fasting Blood Glucose (FBS)          168.0        mg/dL       70.0 - 99.0  [HIGH]
+Post-Prandial Glucose (PPBS)         245.5        mg/dL       90.0 - 140.0 [HIGH]
+HbA1c (Glycated Hemoglobin)          8.4          %           4.0 - 5.6    [HIGH]
+Average Estimated Glucose            194.0        mg/dL       90.0 - 120.0 [HIGH]
+Serum Creatinine                     1.1          mg/dL       0.6 - 1.2    [NORMAL]
+Total Cholesterol                    220.0        mg/dL       125.0 - 200.0 [HIGH]
+Triglycerides                        185.0        mg/dL       50.0 - 150.0  [HIGH]
+Systolic Blood Pressure              138.0        mmHg        90.0 - 120.0  [HIGH]
+Diastolic Blood Pressure             88.0         mmHg        60.0 - 80.0   [HIGH]
+-----------------------------------------------------------------------------------
+CLINICAL INTERPRETATION:
+Markedly elevated fasting and postprandial glycemic markers with HbA1c at 8.4% 
+consistent with uncontrolled Type 2 Diabetes Mellitus and concurrent mild dyslipidemia.
+Urgent consultation with an Endocrinologist and dietary modification advised.

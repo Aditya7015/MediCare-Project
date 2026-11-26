@@ -1,0 +1,19 @@
+METROPOLITAN PATHOLOGY & CLINICAL LABORATORIES
+COMPLETE BLOOD COUNT & HEMATOLOGY PANEL
+
+Patient Name: Meera Sengupta             Age / Sex: 27 Y / Female
+Date: 24-Nov-2026                        Sample ID: MP-10492-H
+
+-----------------------------------------------------------------------------------
+TEST NAME                            RESULT       UNIT        REFERENCE INTERVAL
+-----------------------------------------------------------------------------------
+Hemoglobin (Hb)                      9.2          g/dL        12.0 - 15.5  [LOW]
+WBC (Total Leucocyte Count)          6200         /mcL        4500 - 11000 [NORMAL]
+Platelet Count                       210000       /mcL        150000 - 450000 [NORMAL]
+Serum Ferritin                       12.0         ng/mL       20.0 - 200.0 [LOW]
+Total Cholesterol                    160.0        mg/dL       125.0 - 200.0 [NORMAL]
+TSH (Thyroid)                        2.8          mIU/L       0.4 - 4.5    [NORMAL]
+-----------------------------------------------------------------------------------
+CLINICAL INTERPRETATION:
+Microcytic hypochromic picture with Hemoglobin 9.2 g/dL and depleted ferritin stores 
+indicative of moderate iron deficiency anemia. Clinical correlation recommended.
