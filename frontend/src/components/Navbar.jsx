@@ -21,7 +21,8 @@ import {
   Zap,
   Video,
   LogOut,
-  LogIn
+  LogIn,
+  Layers
 } from 'lucide-react';
 
 export default function Navbar({ 
@@ -34,6 +35,7 @@ export default function Navbar({
   currentUser,
   setIsUserModalOpen,
   setIsGlossaryOpen,
+  setIsDocsOpen,
   isAuthenticated,
   onOpenAuthModal,
   onLogout
@@ -164,6 +166,16 @@ export default function Navbar({
                 <ChevronDown className="w-3 h-3 text-slate-400" />
               </button>
             )}
+
+            {/* Architecture & Scaling Docs Button */}
+            <button
+              onClick={() => setIsDocsOpen && setIsDocsOpen(true)}
+              className="hidden sm:flex items-center space-x-1 px-2.5 py-2 rounded-xl text-indigo-700 hover:bg-indigo-50 border border-indigo-200/80 text-xs font-bold transition-colors"
+              title="Interactive System Architecture & Scaling Docs"
+            >
+              <Layers className="w-3.5 h-3.5" />
+              <span className="hidden lg:inline">Docs</span>
+            </button>
 
             {/* Medical Glossary Dictionary Button */}
             <button

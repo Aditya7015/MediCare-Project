@@ -17,7 +17,8 @@ import MedicalGlossaryModal from './components/MedicalGlossaryModal';
 import HealthRiskCalculator from './components/HealthRiskCalculator';
 import AuthModal from './components/AuthModal';
 import VirtualAIDoctorRoom from './components/VirtualAIDoctorRoom';
-import { HeartPulse, PhoneCall, TrendingUp, ShieldAlert, Sparkles, BookOpen, Video, Stethoscope, Pill, Activity, Droplet } from 'lucide-react';
+import ArchitectureDocsModal from './components/ArchitectureDocsModal';
+import { HeartPulse, PhoneCall, TrendingUp, ShieldAlert, Sparkles, BookOpen, Video, Stethoscope, Pill, Activity, Droplet, Layers } from 'lucide-react';
 import { fetchFamilyProfiles, fetchAuthSession, logoutUser } from './services/api';
 
 export default function App() {
@@ -27,6 +28,7 @@ export default function App() {
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
   const [isUserModalOpen, setIsUserModalOpen] = useState(false);
   const [isGlossaryOpen, setIsGlossaryOpen] = useState(false);
+  const [isDocsOpen, setIsDocsOpen] = useState(false);
   const [emergencyActive, setEmergencyActive] = useState(false);
 
   // Auth State (Login, Signup, Logout)
@@ -185,6 +187,7 @@ export default function App() {
         currentUser={currentUser}
         setIsUserModalOpen={setIsUserModalOpen}
         setIsGlossaryOpen={setIsGlossaryOpen}
+        setIsDocsOpen={setIsDocsOpen}
         isAuthenticated={isAuthenticated}
         onOpenAuthModal={() => setShowAuthModal(true)}
         onLogout={handleLogout}
@@ -388,6 +391,11 @@ export default function App() {
         <MedicalGlossaryModal onClose={() => setIsGlossaryOpen(false)} />
       )}
 
+      {/* Interactive Architecture & Scaling Docs Modal */}
+      {isDocsOpen && (
+        <ArchitectureDocsModal onClose={() => setIsDocsOpen(false)} />
+      )}
+
       {/* Settings Modal */}
       {isSettingsOpen && (
         <SettingsModal
@@ -420,6 +428,13 @@ export default function App() {
           </div>
 
           <div className="flex items-center space-x-4">
+            <button
+              onClick={() => setIsDocsOpen(true)}
+              className="text-indigo-700 font-semibold hover:underline flex items-center space-x-1"
+            >
+              <Layers className="w-3.5 h-3.5" />
+              <span>Architecture &amp; Scaling Docs</span>
+            </button>
             <button
               onClick={() => setIsGlossaryOpen(true)}
               className="text-emerald-700 font-semibold hover:underline flex items-center space-x-1"
